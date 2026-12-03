@@ -5,28 +5,36 @@
 class TailLogs < Formula
   desc "Fast split-pane CLI log tailer for local files and Docker containers"
   homepage "https://github.com/gwdhost/tail-logs"
-  version "2.0.0"
+  version "2.0.1"
   license "MIT"
+
+  bottle do
+    root_url "https://github.com/gwdhost/tail-logs/releases/download/v2.0.1"
+    sha256 cellar: :any_skip_relocation, arm64_monterey: "773edca29370fd3ccfc7de4c90cb79c1f5780309f089f219fb9605b091d959d7"
+    sha256 cellar: :any_skip_relocation, monterey:       "3a1cc1630a257a857fff6901cf2ad5f2d6971fdeb030b4c60d87b929b8a87317"
+    sha256 cellar: :any_skip_relocation, arm64_linux:    "b40d58c2a18f57916698ea8add9d51c6fc413387c3804ed95938410594e008e2"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:   "669a8510016b3a89078b39c3925ed74bd03de0fae580ebfe0b5e2246f796f65a"
+  end
 
   on_macos do
     on_arm do
-      url "https://github.com/gwdhost/tail-logs/releases/download/v2.0.0/tail-logs-aarch64-apple-darwin.tar.gz"
-      sha256 "95155a447a24157e7b8178f486c788d2a1a2ee860ef9416c5b63424d27122eb2"
+      url "https://github.com/gwdhost/tail-logs/releases/download/v2.0.1/tail-logs-aarch64-apple-darwin.tar.gz"
+      sha256 "04fa175bf5002f4604516b3b0344f8c26a7f16d6a5a2cfa6358b587b03b8ed40"
     end
     on_intel do
-      url "https://github.com/gwdhost/tail-logs/releases/download/v2.0.0/tail-logs-x86_64-apple-darwin.tar.gz"
-      sha256 "20628f0a0be240447d7419a7abea930e8c7ca0d84e0f7f3ef6826c5ff515ce37"
+      url "https://github.com/gwdhost/tail-logs/releases/download/v2.0.1/tail-logs-x86_64-apple-darwin.tar.gz"
+      sha256 "a3ef13bbf6af1e50e58981508365bee58ba5fd422466e10be7577a0623270c3a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gwdhost/tail-logs/releases/download/v2.0.0/tail-logs-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b14cbad72b03c382635955f706d6e979130f63f6db4458f6132e690e0c176d6c"
+      url "https://github.com/gwdhost/tail-logs/releases/download/v2.0.1/tail-logs-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "811acd00f6d154d5aaa5dbb2828a502c61c7133f795deac2d5b0630a3086aa43"
     end
     on_intel do
-      url "https://github.com/gwdhost/tail-logs/releases/download/v2.0.0/tail-logs-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f635816e6529b9318bc70a90835c391234bf9303d11373b30081ce40acf17446"
+      url "https://github.com/gwdhost/tail-logs/releases/download/v2.0.1/tail-logs-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "29c7e0726a0f894f2e09a64a9ce5f17df377c1f732be6c1308c5f8fa9f290d2a"
     end
   end
 
